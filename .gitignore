@@ -1,0 +1,31 @@
+# Скомпилированные файлы
+*.o
+*.exe
+*.out
+
+# Исполняемые файлы программы
+main
+test
+btree_program
+
+# Временные файлы
+*.swp
+*.swo
+*~
+*.bak
+
+# Файлы с результатами
+output.txt
+
+# Отладочные файлы
+*.dSYM/
+*.gch
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
